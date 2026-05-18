@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Sistema de Punto de Venta - Livecor",
+    "description": "Sistema web de gestión de inventario y punto de venta para la distribuidora de ropa Livecor. Desarrollo completo de frontend y backend.",
+     "tags": ["NEXT", "TAILWIND"],
+    "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&q=80",
+    "github": "https://github.com/",
+    "link": "https://example.com/"
+  },
+  {
+    "title": "Gestión Veterinaria",
+    "description": "Módulo de gestión veterinaria para Systemwork S.A. Registro de animales, control de citas, tratamientos e historia clínica.",
+     "tags": ["NEXT", "TAILWIND"],
+    "image": "https://images.unsplash.com/photo-1628009368231-7bb7cfcb0def?w=600&q=80",
+    "github": "https://github.com/",
+    "link": "https://example.com/"
+  }
+]

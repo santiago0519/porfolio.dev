@@ -1,0 +1,34 @@
+[
+  {
+    "date": "Enero 2021 - Actualidad",
+    "title": "Desarrollador Full Stack",
+    "company": "Systemwork S.A.",
+    "description": "Desarrollo de aplicaciones web orientadas a empresas y usuarios finales. Implementación de sistemas contables con facturación electrónica, control de inventario y gestión de empleados. Propuesta de mejoras que han optimizado el rendimiento de las aplicaciones.",
+    "current": true
+  },
+  {
+    "date": "Mayo 2023 - Actualidad",
+    "title": "Desarrollador Full Stack",
+    "company": "Contamatic",
+    "description": "Desarrollo de módulos clave para un sistema contable: gestión de tesorería, clientes, proveedores, empleados y control de inventarios. Implementación de comprobantes electrónicos en aplicación móvil para el registro de facturas electrónicas y control de inventario.",
+    "current": true
+  },
+  {
+    "date": "Enero 2023 - Marzo 2023",
+    "title": "Desarrollador Web",
+    "company": "Loving",
+    "description": "Desarrollo de módulos para un sistema de hotelería: control de habitaciones, gestión de empleados, reportes mensuales de ventas y cierres de caja."
+  },
+  {
+    "date": "Agosto 2022 - Noviembre 2022",
+    "title": "Desarrollador Full Stack",
+    "company": "Coop. Transporte Gilberto Zambrano",
+    "description": "Desarrollo de un sistema de encomiendas y boletería que mejoró los procesos de gestión, seguimiento y venta de boletos, optimizando tiempos de espera y la experiencia de usuarios y administradores."
+  },
+  {
+    "date": "Enero 2022 - Agosto 2022",
+    "title": "Desarrollador Full Stack",
+    "company": "Wil&Fam S.A.",
+    "description": "Desarrollo de un sistema de pedidos y gestión empresarial con control de ventas, gestión de inventario y organización del catálogo de productos. Establecimiento de patrones de estructuración de datos para optimizar el rendimiento del sistema."
+  }
+]

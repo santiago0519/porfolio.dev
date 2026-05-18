@@ -1,0 +1,14 @@
+---
+import ExperienceItem from "./ExperienceItem.astro"
+import experience from "@/data/experience.json"
+---
+  
+<ol class="relative border-s border-gray-200 ml-3">
+  {
+    experience.map((experiencie) => (
+      <li class="mb-10 ms-4">
+        <ExperienceItem {...experiencie} />
+      </li>
+    ))
+  }
+</ol>
